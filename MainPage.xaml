@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:maps="clr-namespace:Microsoft.Maui.Controls.Maps;assembly=Microsoft.Maui.Controls.Maps"
+             x:Class="LocationTracker.MainPage"
+             BackgroundColor="#F5F5F7">
+
+    <Grid RowDefinitions="Auto,*" Padding="18" RowSpacing="14">
+
+        <Border Grid.Row="0"
+                BackgroundColor="White"
+                Stroke="#E5E5EA"
+                StrokeThickness="1"
+                Padding="18"
+                StrokeShape="RoundRectangle 24">
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="My Places"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       TextColor="#111111" />
+
+                
+
+                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="10">
+                    <Button Grid.Column="0"
+                            Text="Track"
+                            Clicked="OnTrackClicked"
+                            BackgroundColor="#007AFF"
+                            TextColor="White"
+                            CornerRadius="18" />
+
+                    <Button Grid.Column="1"
+                            Text="Demo Trail"
+                            Clicked="OnDemoClicked"
+                            BackgroundColor="#34C759"
+                            TextColor="White"
+                            CornerRadius="18" />
+
+                    <Button Grid.Column="2"
+                            Text="Clear"
+                            Clicked="OnClearClicked"
+                            BackgroundColor="#FF3B30"
+                            TextColor="White"
+                            CornerRadius="18" />
+                </Grid>
+
+                <Label x:Name="StatusLabel"
+                       Text="Ready to track location."
+                       FontSize="13"
+                       TextColor="#6E6E73" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Border Grid.Row="1"
+                BackgroundColor="White"
+                Stroke="#E5E5EA"
+                StrokeThickness="1"
+                Padding="0"
+                StrokeShape="RoundRectangle 24">
+
+            <maps:Map x:Name="MapView"
+                      IsShowingUser="True"
+                      MapType="Street" />
+        </Border>
+    </Grid>
+</ContentPage>
