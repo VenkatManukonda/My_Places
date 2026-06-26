@@ -138,6 +138,6 @@ public partial class MainPage : ContentPage
             new Location(lastLocation.Latitude, lastLocation.Longitude),
             Distance.FromKilometers(1)));
 
-        StatusLabel.Text = $"Location history loaded successfully.";
+        StatusLabel.Text = $"{locations.Count} locations displayed";
     }
 }

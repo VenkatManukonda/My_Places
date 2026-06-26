@@ -60,7 +60,7 @@
                 StrokeShape="RoundRectangle 24">
 
             <maps:Map x:Name="MapView"
-                      IsShowingUser="True"
+                      IsShowingUser="False"
                       MapType="Street" />
         </Border>
     </Grid>
